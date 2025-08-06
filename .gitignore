@@ -1,0 +1,14 @@
+test_math_solver.ipynb
+test_math_tutor.ipynb
+.env
+prompts/__pycache__/
+chat_history.json
+.streamlit/
+.vscode/
+__pycache__/
+users_database.json
+vector/db_faiss/*
+*.pyc
+*.faiss
+*.pkl
+*.log
